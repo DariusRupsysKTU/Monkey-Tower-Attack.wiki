@@ -1,1 +1,7 @@
-Welcome to the Monkey-Tower-Attack wiki!
+**MTA wiki**
+**Turinys:**
+* Meniu
+* Žaidimo veikėjai
+* Priešai
+* Paimami daiktai
+* Parduotuvė
