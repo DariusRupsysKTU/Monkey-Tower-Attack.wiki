@@ -11,3 +11,5 @@ Pradėjus naują žaidimą ir išjungus jo nepabaigus pagrindinis meniu turės p
 *	“Resume” – išjungia pauzės meniu ir grąžina į žaidimą
 *	“Options” – Leidžia pakeisti grafikos pasirinkimus ir garso efektų garsumą.
 *	“Back to main menu” – Grąžina į pagrindinį meniu.
+
+[<<< Atgal į pradžią](https://github.com/DariusRupsysKTU/Monkey-Tower-Attack/wiki)
