@@ -3,4 +3,4 @@
 * Žaidimo veikėjai
 * Priešai
 * Paimami daiktai
-* Parduotuvė__
+* Parduotuvė
