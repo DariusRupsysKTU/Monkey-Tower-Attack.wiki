@@ -1,6 +1,6 @@
 1.1.	Pagrindinis meniu
 Pirmą kartą paleidus žaidimą pagrindiniame meniu yra 3 mygtukai:
-*	“New Game” – Duoda pasirinkti veikėją. Pasirinkus pradeda naują žaidimą.
+*	“New Game” – Duoda pasirinkti [veikėją](https://github.com/DariusRupsysKTU/Monkey-Tower-Attack/wiki/%C5%BDaid%C4%97jo-veik%C4%97jai). Pasirinkus pradeda naują žaidimą.
 *	“Options” – Leidžia pakeisti grafikos pasirinkimus ir garso efektų garsumą.
 *	“Exit” – Išjungia žaidimą.
 
