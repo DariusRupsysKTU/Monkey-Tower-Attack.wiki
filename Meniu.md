@@ -9,7 +9,7 @@ Pradėjus naują žaidimą ir išjungus jo nepabaigus pagrindinis meniu turės p
 1.2.	Pauzės meniu
 Žaidimo viduje paspaudus mygtuką Esc įsijungia pauzės meniu. Jis turi 3 mygtukus:
 *	“Resume” – išjungia pauzės meniu ir grąžina į žaidimą
-*	“Options” – Leidžia pakeisti grafikos pasirinkimus ir garso efektų garsumą.
+*	“Options” – Leidžia pakeisti grafikos pasirinkimus ir garso efektų garsumą bei pasižiūrėti žaidėjo kontrolės mygtukus.
 *	“Back to main menu” – Grąžina į pagrindinį meniu.
 
 [<<< Atgal į pradžią](https://github.com/DariusRupsysKTU/Monkey-Tower-Attack/wiki)
