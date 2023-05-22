@@ -7,6 +7,8 @@ Parduotuvėje visos bždžionėlės gali nusipirkti šiuos pagerinimus:
 Veikėjas Musammad Avdol taip turi papildomą pasirinkimą:
 * "Cooldown (-0,1)" – Sutrumpina laiko tarpą tarp ugnies atakų 0,1 sekundės. Kaina – 75$.
 
+Žaidėjo gyvybės taškai yra matomi žaidimo ekrane, apačioje dešinėje. Žaidėjo turimi pagerinimai yra matomi "Pauzės meniu".
+
 
 
 
